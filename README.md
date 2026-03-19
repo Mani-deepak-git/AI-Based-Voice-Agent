@@ -1,4 +1,4 @@
-# Agentic Calendar RAG System
+# AI-Based-Voice-Agent
 
 A production-ready, containerized agentic AI system that combines Retrieval-Augmented Generation (RAG) with Model Context Protocol (MCP) tools for Google Calendar integration. The system performs automatic self-evaluation to ensure deterministic, non-hallucinated responses.
 
