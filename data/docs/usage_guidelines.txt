@@ -1,0 +1,38 @@
+CALENDAR USAGE GUIDELINES
+
+Guideline 1: Event Creation Best Practices
+- Always include a clear, descriptive title
+- Provide detailed descriptions for meetings longer than 1 hour
+- Include location or video conference link for all meetings
+- Set appropriate visibility (Private for sensitive meetings)
+
+Guideline 2: Search and Discovery
+- Use consistent naming conventions for similar meeting types
+- Include project codes or keywords in event titles for easy searching
+- Tag events with relevant keywords in descriptions
+- Regular cleanup of old events improves search performance
+
+Guideline 3: Calendar Hygiene
+- Review and update recurring events quarterly
+- Remove or update cancelled meetings immediately
+- Archive completed project meetings after 30 days
+- Keep calendar updated with current availability
+
+Guideline 4: Privacy and Security
+- Personal appointments should be marked as "Private"
+- Confidential meetings require restricted attendee lists
+- Do not include sensitive information in public calendar events
+- Use encrypted meeting links for sensitive discussions
+
+Guideline 5: Integration with Other Tools
+- Calendar events should reference related documents or tickets
+- Include relevant links in event descriptions
+- Sync calendar with project management tools when applicable
+- Export calendar data for reporting purposes monthly
+
+Guideline 6: Reporting and Analytics
+- Monthly calendar reports generated on the first of each month
+- Meeting frequency analysis available upon request
+- Time allocation reports help identify scheduling patterns
+- Export functionality available for all calendar data
+

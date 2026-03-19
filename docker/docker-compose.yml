@@ -1,0 +1,28 @@
+services:
+  agentic-calendar-rag:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: agentic-calendar-rag
+    volumes:
+      # Mount data/docs directory for documents
+      - ../data/docs:/data/docs:ro
+      # Mount credentials.json for Google Calendar API
+      - ../credentials.json:/app/credentials.json:ro
+      # Mount token.json for OAuth token persistence (read-write)
+      - ../token.json:/app/token.json
+    environment:
+      # OpenAI API key (optional, set via .env file or environment variable)
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+      # Document path (matches Dockerfile default)
+      - DOCS_PATH=/data/docs
+      # Google credentials path (matches Dockerfile default)
+      - GOOGLE_CREDENTIALS_PATH=/app/credentials.json
+      # Python settings
+      - PYTHONUNBUFFERED=1
+    stdin_open: true
+    tty: true
+    # Port mapping (for potential future web interface)
+    ports:
+      - "8000:8000"
+

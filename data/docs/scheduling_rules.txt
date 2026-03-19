@@ -1,0 +1,33 @@
+SCHEDULING RULES AND GUIDELINES
+
+Rule 1: Time Block Requirements
+- Morning blocks (9:00 AM - 12:00 PM): Reserved for deep work and critical tasks
+- Afternoon blocks (1:00 PM - 4:00 PM): Available for meetings and collaboration
+- Late afternoon (4:00 PM - 5:00 PM): Open for flexible scheduling
+
+Rule 2: Meeting Frequency
+- One-on-ones: Weekly, 30 minutes, scheduled on Tuesdays or Wednesdays
+- Team meetings: Bi-weekly, 1 hour, scheduled on Mondays
+- Project reviews: Monthly, 2 hours, scheduled on first Friday of month
+- Status updates: Weekly, 15 minutes, scheduled on Fridays at 3:00 PM
+
+Rule 3: Buffer Time
+- All meetings must have 15-minute buffer before and after
+- No back-to-back meetings allowed
+- Travel time must be accounted for in-person meetings
+
+Rule 4: Recurring Events
+- Recurring meetings expire after 3 months and require renewal
+- Quarterly reviews must be scheduled at the beginning of each quarter
+- Annual planning meetings scheduled in December
+
+Rule 5: Emergency Scheduling
+- Emergency meetings can override standard rules but require justification
+- Emergency meetings must be marked with "[URGENT]" in title
+- All emergency meetings are logged for review
+
+Rule 6: External Scheduling
+- External meetings require location information
+- Video conference links must be included for remote participants
+- External meetings require 48-hour advance notice
+

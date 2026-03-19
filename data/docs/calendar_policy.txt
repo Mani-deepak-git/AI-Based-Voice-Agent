@@ -1,0 +1,30 @@
+CALENDAR POLICY DOCUMENT
+
+1. Meeting Scheduling Rules
+   - All meetings must be scheduled at least 24 hours in advance
+   - Meetings cannot exceed 2 hours in duration
+   - Recurring meetings must be approved by department head
+   - External meetings require calendar visibility set to "Public"
+
+2. Availability Windows
+   - Standard business hours: 9:00 AM - 5:00 PM, Monday through Friday
+   - Lunch break: 12:00 PM - 1:00 PM (protected time)
+   - No meetings should be scheduled during lunch break unless explicitly approved
+   - After-hours meetings require manager approval
+
+3. Conflict Resolution
+   - If a scheduling conflict is detected, the system must reject the new meeting
+   - Users must manually resolve conflicts before creating overlapping events
+   - Priority is given to existing confirmed meetings
+
+4. Event Types
+   - Internal meetings: Standard 30-minute default duration
+   - Client meetings: Minimum 1-hour duration, require location
+   - Team standups: Maximum 15 minutes, typically at 9:00 AM
+   - All-hands: 1-hour duration, scheduled on Fridays at 2:00 PM
+
+5. Notification Requirements
+   - All meetings require email notifications to attendees
+   - Reminders must be set 15 minutes before meeting start time
+   - Cancellations must be communicated at least 2 hours in advance
+
