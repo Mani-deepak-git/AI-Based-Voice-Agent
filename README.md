@@ -524,17 +524,10 @@ python3 app/main.py
 4. **Event Creation:**
    - Query: "Create a meeting tomorrow at 3pm"
    - Expected: Checks availability, creates event if available
-   - Evaluation: Should PASS if tool executes successfully
-
-## 📄 License
-
-This project is created for an internship take-home assignment.
+   - Evaluation: Should PASS if tool executes successfully.
 
 ## 👤 Author
 
-Senior AI Platform Engineer
+Mani Deepak Pampana
 
 ---
-
-**Note:** This system is designed for demonstration purposes. For production use, additional security measures, error handling, and scalability improvements would be required.
-
